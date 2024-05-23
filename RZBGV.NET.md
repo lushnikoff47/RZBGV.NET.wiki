@@ -1,3 +1,2 @@
-
-![image](https://github.com/lushnikoff47/RZBGV.NET/assets/161461028/217da46f-3122-4705-b914-1ad5fd143ed9)
+![image](https://github.com/lushnikoff47/RZBGV.NET/assets/161461028/3c679aaa-9ee9-4e51-9c39-5fcd77a56b93)
 
